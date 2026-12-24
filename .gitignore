@@ -1,5 +1,9 @@
-.DS_STORE
+# macOS junk (matches at any depth)
+.DS_Store
+._*
+
+# large / private local-only dirs
+fonts/
+sounds/
+secrets/
 HASH
-fonts/*
-sounds/*
-secrets/*
