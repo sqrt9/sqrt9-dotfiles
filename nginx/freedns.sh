@@ -57,4 +57,4 @@
 
 # You might need to include this path line in crontab, (or specify full paths)
 PATH=/sbin:/bin:/usr/sbin:/usr/bin:/usr/local/sbin:/usr/local/bin
-4,9,14,19,24,29,34,39,44,49,54,59 * * * * sleep 35 ; wget --no-check-certificate -O - https://freedns.afraid.org/dynamic/update.php?$(cat /Users/hpt/docs/software/dotfiles/nginx/HASH) >> freedns_cblt_3runebla_de.log 2>&1 &
+4,9,14,19,24,29,34,39,44,49,54,59 * * * * sleep 35 ; wget --no-check-certificate -O - https://freedns.afraid.org/dynamic/update.php?$(cat /Users/hpt/docs/software/dotfiles/secrets/nginxhash) >> freedns_cblt_3runebla_de.log 2>&1 &

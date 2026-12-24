@@ -19,19 +19,15 @@
 #---default layout (can be bsp, stack or float)
 yabai -m config layout bsp
 
-#---swap windows when dropped in center
-yabai -m config menubar_opacity 1
-
 #---focus follows mouse, mouse follows focus, automatically raise windows
-yabai -m config focus_follows_mouse on
 yabai -m config mouse_follows_focus on
 
 #---padding between windows
-yabai -m config top_padding    5
-yabai -m config bottom_padding 5
-yabai -m config left_padding   5
-yabai -m config right_padding  5
-yabai -m config window_gap     5
+yabai -m config top_padding    0
+yabai -m config bottom_padding 0
+yabai -m config left_padding   0
+yabai -m config right_padding  0
+yabai -m config window_gap     0
 
 #---toggle opacity settings
 yabai -m config window_opacity on
@@ -53,7 +49,6 @@ yabai -m rule --add app="^BetterAudio$" manage=off
 yabai -m rule --add app="^Karabiner-Elements$" manage=off
 yabai -m rule --add app="^Karabiner-EventViewer$" manage=off
 yabai -m rule --add app="^Amphetamine$" manage=off
-yabai -m rule --add app="^Thaw$" manage=off
 yabai -m rule --add app="^Boom 3D$" manage=off
 yabai -m rule --add app="^XLD$" manage=off
 yabai -m rule --add app="^Maccy$" manage=off

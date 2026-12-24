@@ -5,6 +5,7 @@
 #
 
 
+INTERNAL_DISPLAY_ID="37D8832A-2D66-02CA-B9F7-8F30A301B230"
 CLICLICK_MPOS=/Users/$USER/.config/skhd/mpos
 SKHD_WINDOW_OPACITY=/Users/$USER/.config/skhd/trans
 SKHD_CAPS_STATE=/Users/$USER/.config/skhd/caps
@@ -74,6 +75,10 @@ next_display_or_space_looping() {
     #$1 := "-f" | "-b"      (f)orward, (b)ack
     #$2 := "-s | -d"        (d)isplay, (s)pace
     #$3 := int              (optional display or space mission control index)
+    #
+    #liable to break in yabai verions or
+    #when scripting addition is not loaded
+    
     local direction=$1
     local op=$2
     local idx=$3
